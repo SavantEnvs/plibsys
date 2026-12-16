@@ -1,0 +1,9 @@
+project: savantenvs/plibsys
+target: tree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tree/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tree
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+# Keep .git (the image needs the full history); prune local build outputs only.
+mayhem/build-fuzz
+mayhem/build-tests
+mayhem/obj
+fuzz_*
+ctrf-report.json
